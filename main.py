@@ -13,5 +13,5 @@ choinka = """
        |||
        |||
 """
-st.write(choinka)
+st.code(choinka)
 st.write("Aplikacja działa na Renderze.")
