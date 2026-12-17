@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Dzień dobry!")
+st.title("!!!!! Dzień dobry, WESOŁYCH ŚWIĄT !!!!!")
 choinka = """
         *
        ***
